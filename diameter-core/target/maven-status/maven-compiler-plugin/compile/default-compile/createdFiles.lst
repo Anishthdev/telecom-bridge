@@ -1,0 +1,3 @@
+com\telecombridge\diameter\DiameterAvp.class
+com\telecombridge\diameter\DiameterMessage.class
+com\telecombridge\diameter\DiameterCodec.class
